@@ -7,10 +7,11 @@
 **A precision 4K OLED dark desktop theme engineered for low-halation typography, pixel-off efficiency, and restrained warm amber / muted teal accents on Omarchy 4.6+, Arch Linux & Hyprland**
 
 [![Omarchy 4.6+](https://img.shields.io/badge/Omarchy-4.6%2B-d49a4a?style=for-the-badge&labelColor=050507)](https://omarchy.org/)
-[![Mode: Dark OLED](https://img.shields.io/badge/Mode-4K%20OLED-d8dce4?style=for-the-badge&labelColor=050507)](#color-palette--oled-contrast-matrix)
+[![Mode: Dark](https://img.shields.io/badge/Mode-Dark-d8dce4?style=for-the-badge&labelColor=050507)](#color-palette--oled-contrast-matrix)
+[![4K OLED](https://img.shields.io/badge/Display-4K%20OLED-6a9978?style=for-the-badge&labelColor=050507)](#oled-design-philosophy)
 [![Hyprland](https://img.shields.io/badge/Hyprland-Amber%20%E2%86%92%20Teal%2045%C2%B0-5fa3a8?style=for-the-badge&labelColor=050507)](https://hyprland.org/)
 [![Cursors](https://img.shields.io/badge/Cursors-CarbonOLED-e3b26a?style=for-the-badge&labelColor=050507)](#custom-cursor-pack--carbonoled)
-[![License: MIT](https://img.shields.io/badge/License-MIT-6a9978?style=for-the-badge&labelColor=050507)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-9e7b9b?style=for-the-badge&labelColor=050507)](LICENSE)
 [![More Themes](https://img.shields.io/badge/Techaeris-Omarchy%20Themes-6c7a89?style=for-the-badge&labelColor=050507)](https://techaeris.com/omarchy-themes-github/)
 
 <br />
@@ -57,7 +58,7 @@ Built natively on Omarchy 4.6's `colors.toml` template engine—shipping **zero 
 <div align="center">
   <img src="preview.png" alt="CarbonOLED Desktop Showcase" width="100%" />
   <br />
-  <em>Omarchy 4.6 desktop preview featuring Hero Plate 01 (<code>01-carbon-aperture.webp</code>), restrained 45° Amber → Graphite → Teal active border, true-black OLED bar, and verified ANSI contrast palette</em>
+  <em>Omarchy 4.6 desktop featuring Hero Plate 01 (<code>01-carbon-aperture.webp</code>), restrained 45° Amber → Graphite → Teal active window border, true-black OLED shell bar, CarbonOLED Fastfetch telemetry, and verified ANSI palette swatches</em>
 </div>
 
 ---
