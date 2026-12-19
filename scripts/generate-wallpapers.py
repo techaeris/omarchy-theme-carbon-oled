@@ -115,14 +115,16 @@ def draw_frame_and_watermark(ctx: cairo.Context, draw_frame: bool = True) -> Non
             ctx.stroke()
         ctx.restore()
 
-    # Wide-tracked subtle bottom-right watermark
+    # Crisp, wide-tracked uppercase sans-serif bottom-right OLED watermark
+    # Positioned comfortably inside the 48px hairline outer frame (~68-70px from screen edges)
+    # Rendered in Starlight (#d8dce4) at 40% opacity for low-glare graphite legibility.
     text = "BUILT BY TECHAERIS"
-    tracking = 5.4
+    tracking = 6.8
     ctx.save()
-    ctx.select_font_face("JetBrainsMono Nerd Font", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL)
-    ctx.set_font_size(14.0)
+    ctx.select_font_face("Commissioner", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL)
+    ctx.set_font_size(18.0)
 
-    # Measure tracked width
+    # Measure tracked width accurately
     advances = []
     total_w = 0.0
     for ch in text:
@@ -132,17 +134,19 @@ def draw_frame_and_watermark(ctx: cairo.Context, draw_frame: bool = True) -> Non
         total_w += adv
     total_w += tracking * (len(text) - 1)
 
-    x_start = W - pad - 28.0 - total_w
-    y_base = H - pad - 22.0
+    inset_x = 24.0
+    inset_y = 22.0
+    x_start = W - pad - inset_x - total_w
+    y_base = H - pad - inset_y
 
-    # Tiny preceding hairline dash
-    ctx.set_source_rgba(*C_AMBER, 0.32)
-    ctx.set_line_width(1.2)
-    ctx.move_to(x_start - 26.0, y_base - 4.5)
-    ctx.line_to(x_start - 10.0, y_base - 4.5)
+    # Subtle preceding technical hairline rule in muted warm amber
+    ctx.set_source_rgba(*C_AMBER, 0.38)
+    ctx.set_line_width(1.4)
+    ctx.move_to(x_start - 30.0, y_base - 6.0)
+    ctx.line_to(x_start - 12.0, y_base - 6.0)
     ctx.stroke()
 
-    ctx.set_source_rgba(*C_ASH, 0.42)
+    ctx.set_source_rgba(*C_STARLIGHT, 0.40)
     x_cur = x_start
     for ch, adv in zip(text, advances):
         ctx.move_to(x_cur, y_base)
