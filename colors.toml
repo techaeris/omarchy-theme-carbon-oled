@@ -1,0 +1,78 @@
+# CarbonOLED (`carbon-oled`) — Omarchy 4.6+ Theme Palette
+# Engineered for 4K OLED displays: deep near-black UI surfaces to prevent harsh
+# white-on-black halation, true #000000 secondary/pixel-off surfaces, restrained
+# static UI luminance, and warm amber / muted teal accents gentler on blue subpixels.
+#
+# Surfaces: Obsidian Void (#050507), True OLED Black (#000000),
+#           Matte Carbon (#16181d), Graphite Highlight (#232730)
+# Typography: Soft Off-White (#c8cdd6), Muted Starlight (#d8dce4), Carbon Ash (#646b78)
+# Accents: Warm Amber (#d49a4a / #e3b26a), Muted OLED Teal (#5fa3a8 / #7cbdc2),
+#          Soft Sage (#6a9978 / #85b593), Muted Rust (#c46d60 / #d9867a),
+#          Anodized Slate (#6c7a89 / #8997a8), Desaturated Mauve (#9e7b9b / #b896b5)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#d49a4a"
+accent_secondary = "#5fa3a8"
+cursor = "#d49a4a"
+selection = "#232730"
+selection_background = "#232730"
+selection_foreground = "#d8dce4"
+muted = "#646b78"
+
+# Boot Splash & Login Accents
+splash_accent = "#d49a4a"
+splash_foreground = "#d8dce4"
+
+# Backgrounds (Obsidian Void, True OLED Black & Matte Carbon)
+background = "#050507"
+dark_surface = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#16181d"
+
+# Foregrounds (Soft Off-White, Muted Starlight & Carbon Ash — zero pure-white halation)
+foreground = "#c8cdd6"
+dark_foreground = "#646b78"
+light_foreground = "#d0d5de"
+bright_foreground = "#d8dce4"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Restrained Low-Glare Amber -> Graphite -> Teal)
+hyprland_active_border = "rgba(d49a4acc) rgba(2a2d34cc) rgba(5fa3a8cc) 45deg"
+hyprland_inactive_border = "rgba(16181dcc)"
+
+# Semantic Colors (Low-Glare OLED Spectrum — contrast verified on #050507)
+red = "#c46d60"
+green = "#6a9978"
+yellow = "#d49a4a"
+orange = "#d49a4a"
+blue = "#6c7a89"
+magenta = "#9e7b9b"
+cyan = "#5fa3a8"
+brown = "#a67c52"
+
+bright_red = "#d9867a"
+bright_green = "#85b593"
+bright_yellow = "#e3b26a"
+bright_blue = "#8997a8"
+bright_magenta = "#b896b5"
+bright_cyan = "#7cbdc2"
+
+# Standard 16-Color ANSI Palette (CarbonOLED Specification)
+color0 = "#050507"
+color1 = "#c46d60"
+color2 = "#6a9978"
+color3 = "#d49a4a"
+color4 = "#6c7a89"
+color5 = "#9e7b9b"
+color6 = "#5fa3a8"
+color7 = "#c8cdd6"
+color8 = "#16181d"
+color9 = "#d9867a"
+color10 = "#85b593"
+color11 = "#e3b26a"
+color12 = "#8997a8"
+color13 = "#b896b5"
+color14 = "#7cbdc2"
+color15 = "#d8dce4"

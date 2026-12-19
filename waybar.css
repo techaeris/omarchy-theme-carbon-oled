@@ -1,0 +1,18 @@
+/* CarbonOLED — Restrained Low-Glare OLED Waybar Palette */
+@define-color background #000000;
+@define-color surface #050507;
+@define-color raised #16181d;
+@define-color selection #232730;
+@define-color foreground #c8cdd6;
+@define-color bright_foreground #d8dce4;
+@define-color accent #d49a4a;
+@define-color accent_bright #e3b26a;
+@define-color accent_secondary #5fa3a8;
+@define-color teal_bright #7cbdc2;
+@define-color sage #6a9978;
+@define-color rust #c46d60;
+@define-color slate #6c7a89;
+@define-color mauve #9e7b9b;
+@define-color muted #646b78;
+@define-color critical #d9867a;
+@define-color border #2a2d34;

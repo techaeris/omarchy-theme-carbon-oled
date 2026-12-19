@@ -1,0 +1,113 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/carbon-oled.txt",
+    "color": {
+      "1": "38;2;216;220;228",
+      "2": "38;2;212;154;74",
+      "3": "38;2;227;178;106",
+      "4": "38;2;95;163;168",
+      "5": "38;2;106;153;120",
+      "6": "38;2;100;107;120"
+    },
+    "padding": {
+      "top": 1,
+      "right": 3,
+      "left": 1
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "disableLinewrap": true
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[1;38;2;216;220;228mCARBON\u001b[0m\u001b[1;38;2;212;154;74mOLED\u001b[0m \u001b[38;2;95;163;168m//\u001b[0m \u001b[38;2;200;205;214m4K LOW-HALATION\u001b[0m \u001b[38;2;100;107;120m•\u001b[0m \u001b[38;2;106;153;120m#050507\u001b[0m"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;212;154;74m━━━━━━━━━━━━━━━━━━\u001b[38;2;42;45;52m━━━━━━━━━━━━━━━━━━\u001b[38;2;95;163;168m━━━━━━━━━━━━━━━━━━━━━━\u001b[0m"
+    },
+    {
+      "type": "title",
+      "key": "󰀄 Host    ",
+      "keyColor": "38;2;212;154;74",
+      "format": "{user-name}@{host-name}"
+    },
+    {
+      "type": "os",
+      "key": "󰣇 System  ",
+      "keyColor": "38;2;200;205;214"
+    },
+    {
+      "type": "kernel",
+      "key": " Kernel  ",
+      "keyColor": "38;2;95;163;168"
+    },
+    {
+      "type": "uptime",
+      "key": "󱫐 Uptime  ",
+      "keyColor": "38;2;106;153;120"
+    },
+    {
+      "type": "packages",
+      "key": "󰏖 Pkgs    ",
+      "keyColor": "38;2;108;122;137"
+    },
+    {
+      "type": "wm",
+      "key": " WM      ",
+      "keyColor": "38;2;212;154;74"
+    },
+    {
+      "type": "terminal",
+      "key": " Term    ",
+      "keyColor": "38;2;95;163;168"
+    },
+    {
+      "type": "terminalfont",
+      "key": " Font    ",
+      "keyColor": "38;2;200;205;214"
+    },
+    {
+      "type": "cpu",
+      "key": " CPU     ",
+      "keyColor": "38;2;227;178;106",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": " GPU     ",
+      "keyColor": "38;2;124;189;194",
+      "format": "{name}"
+    },
+    {
+      "type": "display",
+      "key": "󱄄 Panel   ",
+      "keyColor": "38;2;212;154;74"
+    },
+    {
+      "type": "memory",
+      "key": " Memory  ",
+      "keyColor": "38;2;106;153;120"
+    },
+    {
+      "type": "disk",
+      "key": "󰋊 Storage ",
+      "keyColor": "38;2;158;123;155",
+      "folders": "/"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;22;24;29m──────────────────────────────────────────────────────────\u001b[0m"
+    },
+    {
+      "type": "colors",
+      "symbol": "square"
+    },
+    "break"
+  ]
+}

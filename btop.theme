@@ -1,0 +1,100 @@
+# CarbonOLED — btop Theme
+# Obsidian Void (#050507), True OLED Black (#000000), Matte Carbon (#16181d),
+# Graphite Highlight (#232730), Soft Off-White (#c8cdd6), Muted Starlight (#d8dce4),
+# Warm Amber (#d49a4a / #e3b26a), Muted OLED Teal (#5fa3a8 / #7cbdc2),
+# Soft Sage (#6a9978 / #85b593), Muted Rust (#c46d60 / #d9867a),
+# Anodized Slate (#6c7a89), Desaturated Mauve (#9e7b9b).
+
+# Main background
+theme[main_bg]="#050507"
+
+# Main text color
+theme[main_fg]="#c8cdd6"
+
+# Title color for boxes
+theme[title]="#d8dce4"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#d49a4a"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#232730"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#d8dce4"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#646b78"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#c8cdd6"
+
+# Background color of the percentage meters
+theme[meter_bg]="#16181d"
+
+# Misc colors for processes box
+theme[proc_misc]="#9e7b9b"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#d49a4a"
+theme[mem_box]="#6a9978"
+theme[net_box]="#5fa3a8"
+theme[proc_box]="#6c7a89"
+
+# Box divider line and small boxes line color
+theme[div_line]="#16181d"
+
+# Temperature graph color (Muted Teal -> Warm Amber -> Muted Rust)
+theme[temp_start]="#5fa3a8"
+theme[temp_mid]="#d49a4a"
+theme[temp_end]="#c46d60"
+
+# CPU graph colors (Warm Amber -> Bright Amber -> Muted Rust)
+theme[cpu_start]="#d49a4a"
+theme[cpu_mid]="#e3b26a"
+theme[cpu_end]="#d9867a"
+
+# Mem/Disk free meter (Soft Sage -> Bright Sage -> Muted Teal)
+theme[free_start]="#6a9978"
+theme[free_mid]="#85b593"
+theme[free_end]="#7cbdc2"
+
+# Mem/Disk cached meter (Anodized Slate -> Bright Slate -> Muted Teal)
+theme[cached_start]="#6c7a89"
+theme[cached_mid]="#8997a8"
+theme[cached_end]="#7cbdc2"
+
+# Mem/Disk available meter (Muted Teal -> Soft Sage -> Warm Amber)
+theme[available_start]="#5fa3a8"
+theme[available_mid]="#6a9978"
+theme[available_end]="#e3b26a"
+
+# Mem/Disk used meter (Warm Amber -> Desaturated Mauve -> Muted Rust)
+theme[used_start]="#d49a4a"
+theme[used_mid]="#9e7b9b"
+theme[used_end]="#d9867a"
+
+# Download graph colors (Muted Teal -> Bright Teal -> Soft Sage)
+theme[download_start]="#5fa3a8"
+theme[download_mid]="#7cbdc2"
+theme[download_end]="#85b593"
+
+# Upload graph colors (Anodized Slate -> Desaturated Mauve -> Bright Amber)
+theme[upload_start]="#6c7a89"
+theme[upload_mid]="#b896b5"
+theme[upload_end]="#e3b26a"
+
+# Process box color gradient
+theme[process_start]="#d49a4a"
+theme[process_mid]="#5fa3a8"
+theme[process_end]="#6a9978"
+
+# Graph gradient colors (True OLED Black -> Matte Carbon -> Amber/Rust)
+theme[gradient_color_0]="#000000"
+theme[gradient_color_1]="#050507"
+theme[gradient_color_2]="#16181d"
+theme[gradient_color_3]="#232730"
+theme[gradient_color_4]="#5fa3a8"
+theme[gradient_color_5]="#6a9978"
+theme[gradient_color_6]="#d49a4a"
+theme[gradient_color_7]="#d9867a"

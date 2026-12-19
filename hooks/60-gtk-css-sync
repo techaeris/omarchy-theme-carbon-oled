@@ -1,0 +1,18 @@
+#!/bin/bash
+# Syncs a theme's optional gtk.css into GTK 3 & GTK 4 user configs on theme change.
+# Only manages symlinks pointing into ~/.local/state/omarchy/current/theme/gtk.css
+# so any user-authored gtk.css is never overwritten.
+
+THEME_GTK="$HOME/.local/state/omarchy/current/theme/gtk.css"
+
+for dir in "$HOME/.config/gtk-3.0" "$HOME/.config/gtk-4.0"; do
+  target="$dir/gtk.css"
+  if [[ -f $THEME_GTK ]]; then
+    mkdir -p "$dir"
+    if [[ ! -e $target || -L $target ]]; then
+      ln -sfn "$THEME_GTK" "$target"
+    fi
+  elif [[ -L $target && $(readlink "$target") == "$THEME_GTK" ]]; then
+    rm -f "$target"
+  fi
+done

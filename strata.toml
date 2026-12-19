@@ -1,0 +1,21 @@
+# CarbonOLED — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "CarbonOLED" in Strata's Your Themes library.
+
+[[themes]]
+id = "carbon-oled"
+name = "CarbonOLED"
+background = "#050507"
+surface = "#000000"
+text = "#c8cdd6"
+accent = "#d49a4a"
+danger = "#c46d60"
+muted = "#16181d"
+highlight = "#232730"
+border = "#2a2d34"
+dim_text = "#646b78"
+syntax_keyword = "#9e7b9b"
+syntax_string = "#6a9978"
+syntax_constant = "#e3b26a"
+syntax_type = "#5fa3a8"
+syntax_preprocessor = "#6c7a89"

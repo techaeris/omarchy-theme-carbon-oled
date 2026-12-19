@@ -1,0 +1,56 @@
+/* CarbonOLED — GTK 3 & GTK 4 Low-Halation OLED Palette */
+@define-color background #050507;
+@define-color oled_black #000000;
+@define-color raised_surface #16181d;
+@define-color selection_graphite #232730;
+@define-color border_graphite #2a2d34;
+@define-color foreground #c8cdd6;
+@define-color bright_foreground #d8dce4;
+@define-color carbon_ash #646b78;
+@define-color warm_amber #d49a4a;
+@define-color bright_amber #e3b26a;
+@define-color oled_teal #5fa3a8;
+@define-color bright_teal #7cbdc2;
+@define-color soft_sage #6a9978;
+@define-color bright_sage #85b593;
+@define-color muted_rust #c46d60;
+@define-color bright_rust #d9867a;
+@define-color anodized_slate #6c7a89;
+@define-color desaturated_mauve #9e7b9b;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @oled_black;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @oled_black;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@raised_surface, 0.92);
+@define-color card_bg_color @oled_black;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @oled_black;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @warm_amber;
+@define-color accent_fg_color @background;
+@define-color accent_color @bright_amber;
+@define-color destructive_bg_color @muted_rust;
+@define-color destructive_fg_color @background;
+@define-color success_bg_color @soft_sage;
+@define-color success_fg_color @background;
+@define-color warning_bg_color @warm_amber;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @bright_rust;
+@define-color error_fg_color @background;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_graphite;
+@define-color theme_selected_fg_color @bright_foreground;
+@define-color insensitive_fg_color @carbon_ash;
+@define-color borders alpha(@raised_surface, 0.92);

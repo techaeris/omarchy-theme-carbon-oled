@@ -1,0 +1,128 @@
+# CarbonOLED — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Engineered for 4K OLED displays: Obsidian Void (#050507) & True OLED Black (#000000) surfaces,
+# Matte Carbon (#16181d) raised chrome, Graphite Highlight (#232730) selection,
+# Soft Off-White (#c8cdd6) & Muted Starlight (#d8dce4) typography,
+# and restrained Warm Amber (#d49a4a) / Muted OLED Teal (#5fa3a8) accents.
+
+[bar]
+background       = "#000000"
+background-alpha = 0.96
+text             = "#c8cdd6"
+active           = "#d49a4a"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(d49a4acc) rgba(2a2d34cc) rgba(5fa3a8cc) 45deg"
+active-border-foreground = "rgba(d49a4acc) rgba(5fa3a8cc) 45deg"
+
+[controls]
+normal-color        = "#c8cdd6"
+normal-fill-alpha   = 0.04
+normal-border       = "#16181d"
+normal-border-width = 1
+normal-border-alpha = 0.78
+
+hover-cursor-color        = "#d8dce4"
+hover-cursor-fill-alpha   = 0.09
+hover-cursor-border       = "#d49a4a"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.64
+
+focus-color        = "#d49a4a"
+focus-fill-alpha   = 0.11
+focus-border       = "#5fa3a8"
+focus-border-width = 1
+focus-border-alpha = 0.72
+
+selected-color        = "#232730"
+selected-fill-alpha   = 0.86
+selected-border       = "#d49a4a"
+selected-border-width = 1
+selected-border-alpha = 0.78
+
+pressed-fill-alpha   = 0.24
+selection-fill-alpha = 0.48
+
+[popups]
+background       = "#000000"
+background-alpha = 0.97
+text             = "#c8cdd6"
+border           = "hyprland.active-border"
+border-alpha     = 0.88
+
+[tooltip]
+background       = "#000000"
+background-alpha = 0.98
+text             = "#d8dce4"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 0.86
+
+[notifications]
+background       = "#050507"
+background-alpha = 0.97
+text             = "#c8cdd6"
+border           = "hyprland.active-border"
+border-alpha     = 0.86
+countdown        = "#5fa3a8"
+
+[launcher]
+background                = "#050507"
+background-alpha          = 0.97
+text                      = "#c8cdd6"
+border                    = "hyprland.active-border"
+border-alpha              = 0.90
+scrim                     = "#000000"
+scrim-alpha               = 0.78
+selected-background       = "#232730"
+selected-background-alpha = 0.90
+selected-text             = "#d8dce4"
+selected-border           = "#d49a4a"
+selected-border-alpha     = 0.80
+
+[menu]
+background                = "#050507"
+background-alpha          = 0.97
+text                      = "#c8cdd6"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.88
+scrim                     = "#000000"
+scrim-alpha               = 0.78
+selected-background       = "#232730"
+selected-background-alpha = 0.90
+selected-text             = "#d8dce4"
+selected-border           = "#5fa3a8"
+selected-border-alpha     = 0.78
+
+[polkit]
+background       = "#000000"
+background-alpha = 0.98
+text             = "#c8cdd6"
+text-error       = "#d9867a"
+border           = "hyprland.active-border"
+border-error     = "#c46d60"
+border-alpha     = 0.90
+scrim            = "#000000"
+scrim-alpha      = 0.82
+accent           = "#d49a4a"
+
+[lock]
+background       = "#000000"
+background-alpha = 0.94
+text             = "#d8dce4"
+placeholder      = "#646b78"
+text-error       = "#d9867a"
+border           = "rgba(d49a4acc) rgba(5fa3a8cc) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#c46d60"
+border-alpha     = 0.88
+selection        = "#d49a4a"
+selection-alpha  = 0.40
+
+[image-picker]
+text                    = "#c8cdd6"
+selected-border         = "#d49a4a"
+selected-border-alpha   = 0.92
+unselected-border       = "#16181d"
+unselected-border-alpha = 0.68

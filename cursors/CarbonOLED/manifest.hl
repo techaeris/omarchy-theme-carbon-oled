@@ -1,0 +1,4 @@
+name = CarbonOLED
+description = CarbonOLED — Precision-machined obsidian pointer & 8-frame segmented aperture spinner for Omarchy
+version = 1.0
+cursors_directory = hyprcursors
